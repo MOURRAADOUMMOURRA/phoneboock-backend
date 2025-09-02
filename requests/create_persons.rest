@@ -1,0 +1,8 @@
+POST https://mon-backend-vbek.onrender.com/api/persons
+Content-Type : application/json
+
+{
+  "name": "Paulmt",
+  "number": "6484338"
+}
+
